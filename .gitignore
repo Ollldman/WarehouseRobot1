@@ -79,7 +79,9 @@ Thumbs.db
 *.pdb.meta
 *.mdb.meta
 TextMesh Pro.meta
-*.png
+Library/*/*.png
+ProfilerCaptures/
+
 
 # Данные профайлера очень много весят
 *.bc7
