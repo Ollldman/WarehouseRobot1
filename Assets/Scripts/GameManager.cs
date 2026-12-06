@@ -290,12 +290,19 @@ private static readonly Vector2[] ExitPositions = new Vector2[]
             || profile.mode == 1 && item.index != progress
             || (profile.mode == 2 || profile.mode == 3) && cargo >= profile.capacity
             || (profile.mode == 4 || profile.mode == 5) && flags[type];
-        if (wrong) { Warn("Действие не принято: проверьте порядок, тип или вместимость."); return; }
+        if (wrong)
+        {
+            if ((profile.mode == 2 || profile.mode == 3) && cargo >= profile.capacity)
+                Warn("Робот вмещает только одну коробку. Сначала доставьте текущую в зону выхода.");
+            else
+                Warn("Действие не принято: проверьте порядок, тип или вместимость.");
+            return;
+        }
         if (profile.mode == 2 || profile.mode == 3) cargo++;
         else { flags[type] = true; progress++; }
         item.gameObject.SetActive(false);
         audioFeedback.PlayCollect();
-        hud.ShowHint("Принято. " + Status(), false);
+        hud.ShowHint("Груз взят. Отвезите его в зону выхода. " + Status(), false);
         Refresh();
     }
 
