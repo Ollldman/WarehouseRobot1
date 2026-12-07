@@ -4014,6 +4014,7 @@ GameObject:
   - component: {fileID: 949593537}
   - component: {fileID: 949593538}
   - component: {fileID: 949593539}
+  - component: {fileID: 949593540}
   m_Layer: 0
   m_Name: Canvas
   m_TagString: Untagged
@@ -4188,6 +4189,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AboutPanel
   buttonPosition: {x: 450, y: -300}
   buttonSize: {x: 320, y: 65}
+--- !u!114 &949593540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 949593530}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82ced8245b4479c47bd89f5b2c553298, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScreenshotCapture
 --- !u!1 &952038576
 GameObject:
   m_ObjectHideFlags: 0
